@@ -72,11 +72,11 @@ function ProjectModal({
         </div>
 
         {/* Screenshot */}
-        <div className="relative w-full aspect-video rounded-xl overflow-hidden border border-white/10 bg-black mb-8">
+        <div className="relative w-full max-h-[65vh] rounded-xl overflow-hidden border border-white/10 bg-[#050505] flex items-center justify-center mb-8">
           <img
             src={project.image}
             alt={project.imageAlt}
-            className="w-full h-full object-cover object-top"
+            className="w-full max-h-[65vh] object-contain"
           />
         </div>
 
@@ -269,7 +269,7 @@ export function WorksSection() {
                   {/* Screenshot */}
                   <div
                     className={cn(
-                      "relative w-full aspect-[16/10] rounded-xl overflow-hidden border border-white/10 bg-black",
+                      "relative w-full aspect-[16/9] rounded-xl overflow-hidden border border-white/10 bg-[#050505] flex items-center justify-center",
                       isFeaturedWide && "lg:col-span-6"
                     )}
                   >
@@ -277,7 +277,7 @@ export function WorksSection() {
                       src={project.image}
                       alt={project.imageAlt}
                       loading="lazy"
-                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                      className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                     />
                     <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 backdrop-blur-md border border-white/15 font-nohemi text-[11px] uppercase tracking-widest text-white/80">
                       {project.number}

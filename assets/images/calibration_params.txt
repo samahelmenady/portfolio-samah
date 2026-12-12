@@ -1,0 +1,5 @@
+{
+  "temperature": 0.9232,
+  "use_tta": true,
+  "uncertainty_threshold": 0.45
+}

@@ -121,8 +121,59 @@ export const aboutContent = {
 
 export const projects: ProjectItem[] = [
   {
-    id: "egy-development",
+    id: "medvision",
     number: "01",
+    title: "MedVision",
+    subtitle: "Multimodal Medical Image Analysis Platform",
+    category: "Multimodal AI / Healthcare AI",
+    image: "/images/projects/project1.jpeg",
+    imageAlt:
+      "MedVision interface showing chest X-ray analysis and structured medical report",
+    repoUrl: "https://github.com/samahelmenady/MedVision",
+    liveUrl:
+      "https://drive.google.com/file/d/1wZ_mN5mTFtqnQhOQed2ctmem3v2IO1fR/view?usp=sharing",
+    overview:
+      "An AI-powered medical imaging assistant that analyzes chest X-rays, identifies potential abnormalities, and generates structured medical reports using MedGemma.",
+    problem:
+      "Medical imaging workflows often involve fragmented tools for image inspection, format handling (such as DICOM alongside standard formats), and structured clinical-style documentation.",
+    solution:
+      "Built a unified Gradio-based multimodal platform powered by MedGemma-4B with automated image validation and preprocessing, six configurable analysis modes, structured report generation, and containerized GCP deployment automation.",
+    capabilities: [
+      "JPEG, PNG, and DICOM image processing",
+      "Automated medical image preprocessing",
+      "Multimodal model inference with MedGemma-4B",
+      "Six configurable analysis modes",
+      "Structured radiology-style report generation",
+      "Markdown and PDF report exports",
+      "Optional Google Cloud Storage integration",
+      "Containerized deployment and GCP deployment automation",
+    ],
+    workflow: [
+      "Medical Image",
+      "Image Validation & Preprocessing",
+      "MedGemma Inference",
+      "Structured Report Generation",
+      "Markdown / PDF Export",
+    ],
+    techStack: [
+      "Python",
+      "PyTorch",
+      "Hugging Face Transformers",
+      "MedGemma",
+      "Gradio",
+      "Docker",
+      "Google Cloud Platform",
+      "Cloud Run",
+      "Compute Engine",
+    ],
+    highlight:
+      "Multimodal model integration, structured outputs, and cloud-oriented AI application development.",
+    disclaimer:
+      "AI-assisted medical image analysis project for research and engineering demonstration; not a clinically validated diagnostic system.",
+  },
+  {
+    id: "egy-development",
+    number: "02",
     title: "EGY Development",
     subtitle: "Egyptian Real Estate Intelligence Platform",
     category: "Machine Learning / Recommendation Systems / Conversational AI",
@@ -130,7 +181,8 @@ export const projects: ProjectItem[] = [
     imageAlt:
       "EGY Development Egyptian real estate AI platform landing page",
     repoUrl: "https://github.com/samahelmenady/EGY_DEVELOPMENT",
-    liveUrl: "https://egydevelopment.vercel.app/",
+    liveUrl:
+      "https://drive.google.com/file/d/1Q2u1Y-8W0dnlSRLNn4K432mOxU0ts-nw/view?usp=sharing",
     overview:
       "An AI-powered real estate platform combining property valuation, personalized recommendations, and conversational property discovery in a unified application.",
     problem:
@@ -167,8 +219,60 @@ export const projects: ProjectItem[] = [
       "Classical machine learning, ensemble modeling, hybrid recommendation systems, and integration of multiple AI services into a unified platform.",
   },
   {
+    id: "roeya",
+    number: "03",
+    title: "Roeya",
+    subtitle: "AI-Powered Interior Design Assistant",
+    category: "Computer Vision / Generative AI / Deep Learning",
+    image: "/images/projects/project3.jpeg",
+    imageAlt:
+      "Roeya bilingual AI-powered interior design assistant web interface",
+    repoUrl: "https://github.com/samahelmenady/roeya_ai_interior_design",
+    liveUrl:
+      "https://drive.google.com/file/d/1e_mLoG5H0slC1XSabJhiAUdX3QH5SLE-/view?usp=sharing",
+    overview:
+      "A bilingual AI-powered interior design assistant that transforms spatial requirements, visual references, and client preferences into structured design concepts and photorealistic interior visualizations.",
+    problem:
+      "Interior designers and clients spend significant time translating scattered spatial requirements and ambiguous style references into cohesive design briefs and initial visual concepts.",
+    solution:
+      "Developed a bilingual (Arabic/English) Flask and SPA application combining Gemini 2.5 Flash vision analysis, structured design brief generation with deterministic fallback, and FLUX.2 photorealistic rendering via Cloudflare Workers AI.",
+    capabilities: [
+      "Multimodal analysis of room photographs and style references",
+      "AI-generated design briefs",
+      "Color palette, material, furniture, lighting, and layout recommendations",
+      "Photorealistic interior design generation via FLUX.2",
+      "Residential, commercial, administrative, and hospitality workflows",
+      "Arabic (RTL) and English (LTR) interface",
+      "Structured API responses and deterministic fallback behavior",
+    ],
+    workflow: [
+      "User Requirements & Reference Images",
+      "Gemini Vision Analysis",
+      "Structured Design Reasoning",
+      "Image Generation Prompt",
+      "FLUX Interior Visualization",
+    ],
+    techStack: [
+      "Python",
+      "Flask",
+      "Gemini 2.5 Flash",
+      "Cloudflare Workers AI",
+      "FLUX.2",
+      "PyTorch",
+      "Hugging Face Transformers",
+      "timm",
+      "Scikit-learn",
+      "JavaScript",
+      "Vercel",
+    ],
+    highlight:
+      "Multimodal AI pipelines, computer vision experimentation, image generation, and applied deep learning research.",
+    researchNote:
+      "Ongoing Deep Learning Research: Includes a 9-notebook comparative experimentation pipeline for classifying 19 interior design styles across a deduplicated dataset of 18,161 images (candidate architectures: Google SigLIP 2 Base, Meta DINOv2 Base, ConvNeXt V2 Tiny, Swin Transformer Tiny, and EfficientNetV2-S) using transfer learning, gradual unfreezing, Macro-F1 evaluation, calibration, and latency benchmarking. Full GPU training, final model selection, and production classifier integration are currently in progress.",
+  },
+  {
     id: "cymbal-paint-agent",
-    number: "02",
+    number: "04",
     title: "Cymbal Paint Agent",
     subtitle: "Intelligent Multi-Agent Shopping Assistant",
     category: "Agentic AI / RAG / Cloud AI",
@@ -215,59 +319,8 @@ export const projects: ProjectItem[] = [
       "Agent orchestration, retrieval-grounded reasoning, function calling, state management, and cloud deployment.",
   },
   {
-    id: "roeya",
-    number: "03",
-    title: "Roeya",
-    subtitle: "AI-Powered Interior Design Assistant",
-    category: "Computer Vision / Generative AI / Deep Learning",
-    image: "/images/projects/project3.jpeg",
-    imageAlt:
-      "Roeya bilingual AI-powered interior design assistant web interface",
-    repoUrl: "https://github.com/samahelmenady/roeya_ai_interior_design",
-    liveUrl: "https://roeyaaiinteriordesign.vercel.app/",
-    overview:
-      "A bilingual AI-powered interior design assistant that transforms spatial requirements, visual references, and client preferences into structured design concepts and photorealistic interior visualizations.",
-    problem:
-      "Interior designers and clients spend significant time translating scattered spatial requirements and ambiguous style references into cohesive design briefs and initial visual concepts.",
-    solution:
-      "Developed a bilingual (Arabic/English) Flask and SPA application combining Gemini 2.5 Flash vision analysis, structured design brief generation with deterministic fallback, and FLUX.2 photorealistic rendering via Cloudflare Workers AI.",
-    capabilities: [
-      "Multimodal analysis of room photographs and style references",
-      "AI-generated design briefs",
-      "Color palette, material, furniture, lighting, and layout recommendations",
-      "Photorealistic interior design generation via FLUX.2",
-      "Residential, commercial, administrative, and hospitality workflows",
-      "Arabic (RTL) and English (LTR) interface",
-      "Structured API responses and deterministic fallback behavior",
-    ],
-    workflow: [
-      "User Requirements & Reference Images",
-      "Gemini Vision Analysis",
-      "Structured Design Reasoning",
-      "Image Generation Prompt",
-      "FLUX Interior Visualization",
-    ],
-    techStack: [
-      "Python",
-      "Flask",
-      "Gemini 2.5 Flash",
-      "Cloudflare Workers AI",
-      "FLUX.2",
-      "PyTorch",
-      "Hugging Face Transformers",
-      "timm",
-      "Scikit-learn",
-      "JavaScript",
-      "Vercel",
-    ],
-    highlight:
-      "Multimodal AI pipelines, computer vision experimentation, image generation, and applied deep learning research.",
-    researchNote:
-      "Ongoing Deep Learning Research: Includes a 9-notebook comparative experimentation pipeline for classifying 19 interior design styles across a deduplicated dataset of 18,161 images (candidate architectures: Google SigLIP 2 Base, Meta DINOv2 Base, ConvNeXt V2 Tiny, Swin Transformer Tiny, and EfficientNetV2-S) using transfer learning, gradual unfreezing, Macro-F1 evaluation, calibration, and latency benchmarking. Full GPU training, final model selection, and production classifier integration are currently in progress.",
-  },
-  {
     id: "sage",
-    number: "04",
+    number: "05",
     title: "Sage",
     subtitle: "AI-Powered Customer Support Intelligence",
     category: "Speech AI / NLP / Reliable Generative AI",
@@ -313,55 +366,6 @@ export const projects: ProjectItem[] = [
     ],
     highlight:
       "Reliable LLM engineering, structured information extraction, provider fallback, evidence verification, and business-oriented AI analytics.",
-  },
-  {
-    id: "medrax",
-    number: "05",
-    title: "MedRAX",
-    subtitle: "Multimodal Medical Image Analysis Platform",
-    category: "Multimodal AI / Healthcare AI",
-    image: "/images/projects/project1.jpeg",
-    imageAlt:
-      "MedRAX Gradio interface showing chest X-ray analysis and differential diagnosis report",
-    repoUrl: "https://github.com/samahelmenady/medrax",
-    overview:
-      "A multimodal AI platform that uses Google's MedGemma-4B model to analyze medical images and generate structured medical reports through an interactive interface.",
-    problem:
-      "Medical imaging workflows often involve fragmented tools for image inspection, format handling (such as DICOM alongside standard formats), and structured clinical-style documentation.",
-    solution:
-      "Built a unified Gradio-based multimodal platform powered by MedGemma-4B with automated image validation and preprocessing, six configurable analysis modes, structured report generation, and containerized GCP deployment automation.",
-    capabilities: [
-      "JPEG, PNG, and DICOM image processing",
-      "Automated medical image preprocessing",
-      "Multimodal model inference with MedGemma-4B",
-      "Six configurable analysis modes",
-      "Structured radiology-style report generation",
-      "Markdown and PDF report exports",
-      "Optional Google Cloud Storage integration",
-      "Containerized deployment and GCP deployment automation",
-    ],
-    workflow: [
-      "Medical Image",
-      "Image Validation & Preprocessing",
-      "MedGemma Inference",
-      "Structured Report Generation",
-      "Markdown / PDF Export",
-    ],
-    techStack: [
-      "Python",
-      "PyTorch",
-      "Hugging Face Transformers",
-      "MedGemma",
-      "Gradio",
-      "Docker",
-      "Google Cloud Platform",
-      "Cloud Run",
-      "Compute Engine",
-    ],
-    highlight:
-      "Multimodal model integration, structured outputs, and cloud-oriented AI application development.",
-    disclaimer:
-      "AI-assisted medical image analysis project for research and engineering demonstration; not a clinically validated diagnostic system.",
   },
 ];
 
